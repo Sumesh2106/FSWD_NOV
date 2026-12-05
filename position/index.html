@@ -1,0 +1,122 @@
+<!-- day7-task1: create 5 child container inside the parent 
+ container  each child should place in each conner and 
+ at last 5 child alone place at the center of parent container, 
+ chilcontainer size W:120px h:120px parent h:400px-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+</head>
+<style>
+    .box1,
+    .box2,
+    .box4,.box3,
+    .box5 {
+
+        height: 120px;
+
+        background-color: aqua;
+        width: 120px;
+        display: flex;
+        justify-content: center;
+
+        align-items: center;
+
+        position: relative;
+        /*parent space*/
+        top: 200px;
+        left: 10px;
+        z-index: 1;
+
+    }
+
+    /* .box5 { */
+        /* position: sticky; */
+        /* display: block;
+        display: none; */
+    /* top: 20px */
+    /* } */
+/* 
+
+    .box3 {
+        height: 120px;
+
+        background-color: rgb(0, 255, 30);
+        width: 120px;
+        display: flex;
+        justify-content: center;
+
+        align-items: center; */
+        /* display: flex; */
+    /* position: absolute;
+    /* body space*/
+    /* top: 200px;
+    left: 10px;
+    z-index: 0; */
+
+    /* }  */
+
+   .parent {
+        display: flex;
+        flex-direction: row;
+        /* padding: 10px; */
+        /* justify-content: center; */
+        /* align-items: center; */
+        background-color: brown;
+        height: 400px;
+        gap: 10px;
+    }
+</style>
+
+<body>
+    <div class="parent">
+        <div class="box1">1</div>
+        <div class="box2">2</div>
+        <div class="box3">3</div>
+        <div class="box4">4</div>
+        <div class="box5">5</div>
+    </div>
+    <div class="samplecontainer">6
+
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat dolorum distinctio optio nemo accusantium
+        consequuntur, minima beatae magni dolor porro sit repudiandae dolores non reiciendis id deserunt a labore ipsa
+        mollitia, culpa adipisci libero aliquid iste? Ut, sequi sapiente? Consequuntur, qui! Facere sed dolor, molestiae
+        quisquam quis a quia laboriosam voluptates quas placeat perferendis deserunt? Eius officiis alias magni
+        mollitia! Totam, necessitatibus? Dolorem quis optio sit veniam id cumque, corporis odio deserunt laudantium
+        earum aut impedit, doloribus neque eligendi nesciunt. At animi accusantium minima qui provident dolorem
+        obcaecati dignissimos, incidunt minus quo aperiam perspiciatis molestiae omnis culpa voluptas corporis facere
+        odio nulla repellendus possimus porro deserunt officia fugit? Dicta odio magni qui debitis voluptate eaque
+        officiis dolor iusto nesciunt porro ullam quidem consequuntur iste in earum ab enim vero similique, praesentium
+        molestiae, blanditiis nulla! Molestias consequuntur, optio, illum magnam nostrum ex possimus eius, quo aliquam
+        obcaecati voluptates perspiciatis repellendus voluptatibus. Quidem numquam accusamus in sapiente molestias? Cum
+        provident dolorem dolorum cupiditate. Illo cupiditate nulla nemo atque! Libero temporibus, assumenda id
+        molestiae delectus hic magni laborum eaque unde! Est molestias similique dolor? Animi quos, eum, porro sit
+        labore dolores ullam tenetur obcaecati, dicta blanditiis suscipit nostrum sed aspernatur. Iure voluptate itaque
+        architecto minus deserunt quos nemo ab alias ex. Aliquam officia culpa minima, autem deserunt dicta, veniam amet
+        reiciendis voluptas sunt ipsa, obcaecati omnis excepturi quia animi vero molestias eum velit? Dolorum iste
+        minima consectetur. Dolorem quidem, fugiat saepe rem illum voluptate, nisi ducimus doloremque nesciunt porro sed
+        quisquam rerum natus, vitae consectetur cum blanditiis expedita nam esse perferendis? Debitis alias architecto
+        eius, error blanditiis iusto, voluptates repellendus ipsa, tenetur totam cupiditate! Error sunt sint tempora
+        minima amet, numquam animi totam, dicta quasi mollitia ratione doloribus modi. Laborum nostrum autem doloribus
+        corporis fugit consectetur eligendi quas perferendis iste aspernatur, sunt magnam dicta repellat amet dolores
+        nesciunt voluptatem enim cumque optio facilis. Nihil recusandae numquam temporibus soluta veniam consequuntur ad
+        modi nam? Ab asperiores corrupti numquam, perspiciatis ipsam animi hic dolor ducimus iure porro aspernatur
+        itaque. Maiores vel reprehenderit, facere libero accusamus quas soluta amet ipsa, ea sapiente vitae, eveniet
+        nesciunt? Voluptatem, cupiditate officiis. Ipsum ipsa velit temporibus quasi facilis cum voluptatum sint ad
+        voluptas aliquid numquam quae dicta nemo optio sapiente esse quis quisquam libero quod repudiandae perferendis,
+        magnam eum nobis ipsam. Ducimus, aspernatur delectus eius officia eos quam similique. Ipsa laborum nemo
+        voluptates, aliquid doloribus consequatur! Magnam optio repudiandae quae eius repellat reprehenderit voluptas
+        rerum molestias pariatur eveniet sed, ipsa laborum laboriosam atque error deleniti ducimus reiciendis fugit
+        recusandae facere. Consectetur mollitia impedit qui, perferendis natus iure illo numquam vero repudiandae
+        veritatis ipsum illum velit accusantium eligendi eum assumenda cumque consequuntur, quae fuga iste placeat,
+        excepturi tenetur nesciunt aliquid? Provident est aspernatur ad voluptatum, minima nesciunt molestias in quae
+        cum aliquid, hic neque unde perferendis nemo blanditiis commodi voluptas dolor recusandae earum dolore beatae
+        porro? Eum incidunt quisquam mollitia aspernatur alias sequi a dolorem, culpa tempore voluptates repellendus
+        exercitationem laudantium quam voluptas quod quia, cumque perferendis nobis officiis commodi. Impedit?</p>
+</body>
+
+</html>
