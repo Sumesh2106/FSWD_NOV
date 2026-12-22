@@ -50,10 +50,165 @@
                     </p>
                     <img src="https://static.vecteezy.com/system/resources/previews/054/615/092/large_2x/ecology-and-environment-city-scape-vector.jpg"
                         alt="">
-                    <button>Explore more</button>
+                    <div class="container fx-layer">
+  <div class="top">
+    <div class="box start-btn" style="--w: 260px; --h: 75px; --tr: 15%;">
+      <span class="text">Get started</span>
+      <div class="btn-icon">
+        <svg
+          class="svg"
+          viewBox="0 0 1024 1024"
+          version="1.1"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M779.180132 473.232045 322.354755 16.406668c-21.413706-21.413706-56.121182-21.413706-77.534887 0-21.413706 21.413706-21.413706 56.122205 0 77.534887l418.057421 418.057421L244.819868 930.057421c-21.413706 21.413706-21.413706 56.122205 0 77.534887 10.706853 10.706853 24.759917 16.059767 38.767955 16.059767s28.061103-5.353938 38.767955-16.059767L779.180132 550.767955C800.593837 529.35425 800.593837 494.64575 779.180132 473.232045z"
+          ></path>
+        </svg>
+      </div>
+      <div class="circle-overlay"></div>
+    </div>
+  </div>
+</div>
+
         </div>
     </section>
     <section id="contact">
+        
+        <div class="contact">
+            <h1>Contact Us</h1>
+        <p> We would love to hear from you!</p>
+        <form action="">
+            <label for="">Full Name</label>
+            <input type="text" name="" placeholder="Enter your name">
+            <label for="">Emali Address</label>
+            <input type="email" name="" placeholder="Enter your email">
+            <label for="">Phone Number</label>
+            <input type="tel" name="" placeholder="Enter your phone number">
+            <label for="">Subject</label>            
+            <select required name="" id="" >
+                <option value="">Select Subject</option>
+                <option value="">General Enquiry</option>
+                <option value="">Business Enquiry</option>
+                <option value="">Technical Support</option>
+                <option value="">other</option>
+            </select>
+            <label for="">Your Message</label>
+            <textarea rows="5" name="" id="" placeholder="Write your Message" required></textarea>
+            <button type="submit">Submit Message</button>
+        </form>
+        <div class="container">
+  <div class="tags-container" id="tagsContainer">
+    <div class="tag">Design</div>
+    <div class="tag">Development</div>
+    <div class="tag">Marketing</div>
+    <button class="add-button" id="addButton">+</button>
+  </div>
+  <script>
+    class DynamicTags {
+  constructor() {
+    this.container = document.getElementById("tagsContainer")
+    this.addButton = document.getElementById("addButton")
+    this.tagSuggestions = [
+      "JavaScript",
+      "React",
+      "CSS",
+      "HTML",
+      "Node.js",
+      "Python",
+      "TypeScript",
+      "Vue.js",
+      "Angular",
+      "Svelte",
+      "Next.js",
+      "Tailwind",
+      "MongoDB",
+      "PostgreSQL",
+      "GraphQL",
+      "REST API",
+      "sumeshcoureses"
+    ]
+
+    this.init()
+  }
+
+  init() {
+    this.addButton.addEventListener("click", () => this.addTag())
+
+    // Add click listeners to existing tags
+    this.container.querySelectorAll(".tag").forEach((tag) => {
+      this.addTagListeners(tag)
+    })
+  }
+
+  addTag() {
+    // Get a random tag suggestion that's not already used
+    const existingTags = Array.from(this.container.querySelectorAll(".tag")).map((tag) => tag.textContent.trim())
+
+    const availableTags = this.tagSuggestions.filter((suggestion) => !existingTags.includes(suggestion))
+
+    if (availableTags.length === 0) {
+      // If no suggestions left, create a generic tag
+      const tagCount = existingTags.length
+      this.createTag(`Tag ${tagCount + 1}`)
+      return
+    }
+
+    const randomTag = availableTags[Math.floor(Math.random() * availableTags.length)]
+    this.createTag(randomTag)
+  }
+
+  createTag(text) {
+    const tag = document.createElement("div")
+    tag.className = "tag fade-in"
+    tag.textContent = text
+
+    // Insert before the add button
+    this.container.insertBefore(tag, this.addButton)
+
+    // Add event listeners
+    this.addTagListeners(tag)
+
+    // Remove animation class after animation completes
+    setTimeout(() => {
+      tag.classList.remove("fade-in")
+    }, 300)
+  }
+
+  addTagListeners(tag) {
+    tag.addEventListener("click", (e) => {
+      e.stopPropagation()
+      this.removeTag(tag)
+    })
+  }
+
+  removeTag(tag) {
+    tag.style.animation = "fadeIn 0.2s ease-out reverse"
+
+    setTimeout(() => {
+      tag.remove()
+    }, 200)
+  }
+}
+
+// Initialize the dynamic tags component
+document.addEventListener("DOMContentLoaded", () => {
+  new DynamicTags()
+})
+
+// Simulate sibling-count() functionality with CSS custom properties
+const observer = new MutationObserver(() => {
+  const tags = document.querySelectorAll(".tag")
+})
+
+observer.observe(document.getElementById("tagsContainer"), {
+  childList: true,
+  subtree: true,
+})
+
+  </script>
+</div>
+        </div>
         <footer class="footer">
             <div class="footer-container">
                 <div class="footer-box">
